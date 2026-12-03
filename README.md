@@ -30,11 +30,23 @@
 **Data Analytics & Visualization**
 
 <a href="https://www.microsoft.com/en-in/microsoft-365/excel">
-  <img src="(https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Microsoft_Office_Excel_%282025%E2%80%93present%29.svg/1280px-Microsoft_Office_Excel_%282025%E2%80%93present%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail)" width="48" height="48" />
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Microsoft_Office_Excel_%282025%E2%80%93present%29.svg/1280px-Microsoft_Office_Excel_%282025%E2%80%93present%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" width="48" height="48" />
 </a>
 
 <a href="https://www.microsoft.com/en-us/power-platform/products/power-bi">
   <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/New_Power_BI_Logo.svg/1280px-New_Power_BI_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20210102182532" width="48" height="48" />
+</a>
+
+<a href="https://numpy.org/doc/stable/">
+  <img src="https://github.com/numpy/numpy/blob/main/branding/logo/secondary/numpylogo2.png" width="48" height="48" />
+</a>
+
+<a href="https://pandas.pydata.org/docs/">
+  <img src="https://pandas.pydata.org/static/img/pandas_secondary.svg"/>
+</a>
+
+<a href="https://matplotlib.org/">
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Matplotlib_icon.svg/500px-Matplotlib_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20150311090915" width="48" height="48" />
 </a>
 
 **Tools & Platforms**
