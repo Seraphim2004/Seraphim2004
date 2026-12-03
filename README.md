@@ -20,7 +20,8 @@
 
 **Programming Languages & Web Development**
 
-[![My Skills](https://skillicons.dev/icons?i=c,cpp,python,html,css)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=c)](https://skillicons.de)
+[![My Skills](https://skillicons.dev/icons?i=cpp)](https://isocpp.org/)
 
 **Data Analytics & Visualization**
 
