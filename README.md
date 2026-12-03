@@ -1,4 +1,4 @@
-# Hey 👋, Prajwal Shukla this side!!
+# Heya folks, Prajwal Shukla this side!!
 
 
 ### Aspiring Data Analyst | Playing with numbers is a Hobby | Making Data more Human
@@ -27,6 +27,8 @@
 [![My Skills](https://skillicons.dev/icons?i=css)](https://www.w3.org/Style/CSS/Overview.en.html)
 [![My Skills](https://skillicons.dev/icons?i=js)](https://www.w3.org/wiki/JavaScript_best_practices)
 
+
+
 **Data Analytics & Visualization**
 
 <a href="https://www.microsoft.com/en-in/microsoft-365/excel" style="text-decoration: none;">
@@ -48,6 +50,8 @@
 <a href="https://matplotlib.org/" style="text-decoration: none;">
   <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Matplotlib_icon.svg/500px-Matplotlib_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20150311090915" width="48" height="48" style="display: block; border: 0;" />
 </a>
+
+
 
 **Tools & Platforms**
 
