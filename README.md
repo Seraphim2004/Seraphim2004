@@ -30,11 +30,11 @@
 **Data Analytics & Visualization**
 
 <a href="https://www.microsoft.com/en-in/microsoft-365/excel">
-  <img src="https://cdn.simpleicons.org/microsoftexcel/217346" width="48" height="48" />
+  <img src="(https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Microsoft_Office_Excel_%282025%E2%80%93present%29.svg/1280px-Microsoft_Office_Excel_%282025%E2%80%93present%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail)" width="48" height="48" />
 </a>
 
 <a href="https://www.microsoft.com/en-us/power-platform/products/power-bi">
-  <img src="https://cdn.simpleicons.org/powerbi/F2C811" width="48" height="48" />
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/New_Power_BI_Logo.svg/1280px-New_Power_BI_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20210102182532" width="48" height="48" />
 </a>
 
 **Tools & Platforms**
