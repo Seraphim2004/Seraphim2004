@@ -72,19 +72,6 @@
 - Analyzed job postings using advanced SQL queries.
 - Utilized CTEs, subqueries, joins, and aggregations.
 - Identified high-paying roles and the most demanded skills in the data industry.
-
-**🤖 Data Analyst Salary Prediction | Machine Learning**
-
-- Developing a salary prediction model using CatBoost.
-- Using job titles and job locations as predictive features.
-- Exploring machine learning techniques for salary estimation.
-
-**🌐 EduOmega | Educational Institute Management System**
-
-- Worked on developing an educational management system.
-- Utilized HTML, CSS, and JavaScript.
-- Focused on building functional and user-friendly web interfaces.
-
 ---
 
 ### 📈 GitHub Stats
