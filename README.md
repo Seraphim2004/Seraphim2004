@@ -1,7 +1,7 @@
-# Heya folks, Prajwal Shukla this side!!
+<h1 align="center">Heya folks, Prajwal Shukla this side!!</h1>
 
 
-### Aspiring Data Analyst | Playing with numbers is a Hobby | Making Data more Human
+<h3 align="center"> Aspiring Data Analyst | Playing with numbers is a Hobby | Making Data more Human </h3>
 
 ---
 
