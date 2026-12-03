@@ -20,60 +20,15 @@
 
 **Programming Languages & Web Development**
 
-<p align="left">
-  <a href="https://www.python.org/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=python" />
-  </a>
-  <a href="https://isocpp.org/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=cpp" />
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-    <img src="https://skillicons.dev/icons?i=javascript" />
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
-    <img src="https://skillicons.dev/icons?i=html" />
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
-    <img src="https://skillicons.dev/icons?i=css" />
-  </a>
-</p>
+[![My Skills](https://skillicons.dev/icons?i=c,cpp,python,html,css)](https://skillicons.dev)
 
 **Data Analytics & Visualization**
 
-<p align="left">
-  <a href="https://www.microsoft.com/en-in/microsoft-365/excel" target="_blank">
-    <img src="https://skillicons.dev/icons?i=excel" />
-  </a>
-  <a href="https://powerbi.microsoft.com/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=powerbi" />
-  </a>
-  <a href="https://numpy.org/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=numpy" />
-  </a>
-  <a href="https://pandas.pydata.org/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=pandas" />
-  </a>
-  <a href="https://matplotlib.org/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=matplotlib" />
-  </a>
-</p>
+[![My Skills](https://skillicons.dev/icons?i=powershell)](https://skillicons.dev)
 
 **Tools & Platforms**
 
-<p align="left">
-  <a href="https://www.mysql.com/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=mysql" />
-  </a>
-  <a href="https://git-scm.com/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=git" />
-  </a>
-  <a href="https://github.com/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github" />
-  </a>
-  <a href="https://code.visualstudio.com/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=vscode" />
-  </a>
-</p>
+[![My Skills](https://skillicons.dev/icons?i=mysql,git,github,postgres,vscode)](https://skillicons.dev)
 
 ---
 
