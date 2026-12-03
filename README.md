@@ -42,7 +42,7 @@
 </a>
 
 <a href="https://pandas.pydata.org/docs/">
-  <img src="https://pandas.pydata.org/static/img/pandas_secondary.svg"/>
+  <img src="https://pandas.pydata.org/static/img/pandas_secondary.svg" width="48" height="48"/>
 </a>
 
 <a href="https://matplotlib.org/">
