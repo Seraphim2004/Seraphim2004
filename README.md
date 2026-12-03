@@ -1,7 +1,5 @@
-## Hi 👋, Prajwal Shukla this side!!
+#Hi 👋, Prajwal Shukla this side!!
 
-
-# Hi 👋, I'm Prajwal Shukla
 
 ### Aspiring Data Analyst | Software Developer | Turning Data into Insights
 
