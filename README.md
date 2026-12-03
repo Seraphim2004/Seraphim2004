@@ -1,13 +1,13 @@
-#Hi 👋, Prajwal Shukla this side!!
+# Hey 👋, Prajwal Shukla this side!!
 
 
-### Aspiring Data Analyst | Software Developer | Turning Data into Insights
+### Aspiring Data Analyst | Playing with numbers is a Hobby | Making Data more Human
 
 ---
 
 ### 👨‍💻 About Me
 
-- 🎓 Computer Science graduate passionate about technology and data.
+- 🎓 Mechatronics Engineering graduate passionate about technology and data.
 - 📊 Interested in Data Analytics, Data Science, and Business Intelligence.
 - 💻 Experienced in Python, SQL, Power BI, and Web Development.
 - 📈 Enjoy exploring datasets, discovering patterns, and transforming raw data into meaningful insights.
@@ -26,12 +26,10 @@
 
 **Data Analytics & Visualization**
 
-<p>
-  <img src="https://img.shields.io/badge/Power%20BI-F1C912?style=for-the-badge&logo=powerbi&logoColor=black" />
+<p align="left">
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 </p>
 
 **Databases & Tools**
@@ -83,23 +81,13 @@
 
 ---
 
-### 📫 Connect With Me
+### 🤝 Connect With Me
 
-<p align="left">
-  <a href="https://github.com/Seraphim2004">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/pshukla2004/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://prjwl.me">
-    <img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-</p>
+- **Portfolio:** https://prjwl.me
+- **LinkedIn:** https://www.linkedin.com/in/pshukla2004/
+- **Email:** prajwalparagshukla@gmail.com
 
 ---
-
-⭐ Always learning, building, and exploring new technologies.
 
 💡 Let's connect and build something interesting!
 
