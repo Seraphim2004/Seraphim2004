@@ -29,11 +29,19 @@
 
 **Data Analytics & Visualization**
 
-[![My Skills](https://skillicons.dev/icons?i=powershell)](https://skillicons.dev)
+[![Excel](https://cdn.simpleicons.org/microsoftexcel/217346)](https://www.microsoft.com/en-in/microsoft-365/excel)
+[![Power BI](https://cdn.simpleicons.org/powerbi/F2C811)](https://www.microsoft.com/en-us/power-platform/products/power-bi)
+[![NumPy](https://cdn.simpleicons.org/numpy/013243)](https://numpy.org/)
+[![Pandas](https://cdn.simpleicons.org/pandas/150458)](https://pandas.pydata.org/)
+[![Matplotlib](https://cdn.simpleicons.org/matplotlib/11557C)](https://matplotlib.org/)
 
 **Tools & Platforms**
 
-[![My Skills](https://skillicons.dev/icons?i=mysql,git,github,postgres,vscode)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=postgres)](https://www.postgresql.org/)
+[![My Skills](https://skillicons.dev/icons?i=mysql)](https://www.mysql.com/)
+[![My Skills](https://skillicons.dev/icons?i=git)](https://git-scm.com/)
+[![My Skills](https://skillicons.dev/icons?i=github)](https://www.github.com/)
+[![My Skills](https://skillicons.dev/icons?i=vscode)](https://code.visualstudio.com/)
 
 ---
 
