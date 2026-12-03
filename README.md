@@ -20,8 +20,12 @@
 
 **Programming Languages & Web Development**
 
-[![My Skills](https://skillicons.dev/icons?i=c)](https://skillicons.de)
+[![My Skills](https://skillicons.dev/icons?i=c)](https://www.c-language.org/)
 [![My Skills](https://skillicons.dev/icons?i=cpp)](https://isocpp.org/)
+[![My Skills](https://skillicons.dev/icons?i=python)](https://www.python.org/)
+[![My Skills](https://skillicons.dev/icons?i=html)](https://html.spec.whatwg.org/multipage/)
+[![My Skills](https://skillicons.dev/icons?i=css)](https://www.w3.org/Style/CSS/Overview.en.html)
+[![My Skills](https://skillicons.dev/icons?i=js)](https://www.w3.org/wiki/JavaScript_best_practices)
 
 **Data Analytics & Visualization**
 
