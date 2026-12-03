@@ -29,27 +29,24 @@
 
 **Data Analytics & Visualization**
 
-<a href="https://www.microsoft.com/en-in/microsoft-365/excel">
-  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Microsoft_Office_Excel_%282025%E2%80%93present%29.svg/1280px-Microsoft_Office_Excel_%282025%E2%80%93present%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" width="48" height="48" />
+<a href="https://www.microsoft.com/en-in/microsoft-365/excel" style="text-decoration: none;">
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Microsoft_Office_Excel_%282025%E2%80%93present%29.svg/1280px-Microsoft_Office_Excel_%282025%E2%80%93present%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" width="48" height="48" style="display: block; border: 0;" />
 </a>
 
-<a href="https://www.microsoft.com/en-us/power-platform/products/power-bi">
-  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/New_Power_BI_Logo.svg/1280px-New_Power_BI_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20210102182532" width="48" height="48" />
+<a href="https://www.microsoft.com/en-us/power-platform/products/power-bi" style="text-decoration: none;">
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/New_Power_BI_Logo.svg/1280px-New_Power_BI_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20210102182532" width="48" height="48" style="display: block; border: 0;" />
 </a>
 
-<a href="https://numpy.org/doc/stable/">
-  <img src="https://github.com/numpy/numpy/blob/main/branding/logo/secondary/numpylogo2.png" width="48" height="48" />
+<a href="https://numpy.org/doc/stable/" style="text-decoration: none;">
+  <img src="https://github.com/numpy/numpy/blob/main/branding/logo/secondary/numpylogo2.png" width="48" height="48" style="display: block; border: 0;" />
 </a>
 
-<a href="https://pandas.pydata.org/docs/">
-  <img src="https://pandas.pydata.org/static/img/pandas_secondary.svg"
-       width="48"
-       height="48"
-       style="background-color: white; padding: 5px; border-radius: 6px;" />
+<a href="https://pandas.pydata.org/docs/" style="text-decoration: none;">
+  <img src="https://pandas.pydata.org/static/img/pandas_secondary.svg" width="48" height="48" style="display: block; border: 0;" />
 </a>
 
-<a href="https://matplotlib.org/">
-  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Matplotlib_icon.svg/500px-Matplotlib_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20150311090915" width="48" height="48" />
+<a href="https://matplotlib.org/" style="text-decoration: none;">
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Matplotlib_icon.svg/500px-Matplotlib_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20150311090915" width="48" height="48" style="display: block; border: 0;" />
 </a>
 
 **Tools & Platforms**
