@@ -29,11 +29,13 @@
 
 **Data Analytics & Visualization**
 
-[![Excel](https://cdn.simpleicons.org/microsoftexcel/217346)](https://www.microsoft.com/en-in/microsoft-365/excel)
-[![Power BI](https://cdn.simpleicons.org/powerbi/F2C811)](https://www.microsoft.com/en-us/power-platform/products/power-bi)
-[![NumPy](https://cdn.simpleicons.org/numpy/013243)](https://numpy.org/)
-[![Pandas](https://cdn.simpleicons.org/pandas/150458)](https://pandas.pydata.org/)
-[![Matplotlib](https://cdn.simpleicons.org/matplotlib/11557C)](https://matplotlib.org/)
+<a href="https://www.microsoft.com/en-in/microsoft-365/excel">
+  <img src="https://cdn.simpleicons.org/microsoftexcel/217346" width="48" height="48" />
+</a>
+
+<a href="https://www.microsoft.com/en-us/power-platform/products/power-bi">
+  <img src="https://cdn.simpleicons.org/powerbi/F2C811" width="48" height="48" />
+</a>
 
 **Tools & Platforms**
 
